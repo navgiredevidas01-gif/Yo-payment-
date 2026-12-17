@@ -1,0 +1,6 @@
+{
+  "name": "Yo Payment",
+  "description": "Smart UPI & personal finance app with UPI Lite, RuPay on UPI, Autopay, multilingual voice payments, offline USSD/NFC support, AI fraud detection, digital gold savings, and biometric security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
